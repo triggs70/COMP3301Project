@@ -1,4 +1,4 @@
-# COMP3301Project - Huma Pose Pixel Art Generation
+# COMP3301Project - Human Pose Pixel Art Generation
 Group Project for Tyler Riggs and Aiden Maher
 
 ## Overview
@@ -7,7 +7,7 @@ This is a browser based app that converts human body landmarks/movements into a 
 ## Requirements
 - VSCode, with live server extension
 - Webcam
-- Internet connection (mediapipe)/ browser to run app
+- Internet connection (MediaPipe)/ browser to run app
 
 ## Running The App
 - Download this repo
@@ -15,11 +15,15 @@ This is a browser based app that converts human body landmarks/movements into a 
 - Install live server extension
 - Find `index.html` -> right click -> "Open with live server"
 - Allow webcam on browser when prompted
-- Position yourself in front of character, move around to see pixel art character mimic you
+- Position yourself in front of webcam, move around to see pixel art character mimic you
 - If webcam is unavailable, you will automatically enter demo mode, where a mock pixel art character will be simulated
 
-## Structure
+## App Controls
+- Pause Button: Pauses Pixel character
+- Resume Button: Resumes Pixel character
+- Start FPS Test Button: Runs a 30 second test and displays average rendering fps over that span
 
+## Structure
 | File | Description |
 | --- | --- |
 | `index.html` | Main webpage structure/interface |
