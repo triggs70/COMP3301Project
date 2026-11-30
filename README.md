@@ -1,5 +1,12 @@
-# COMP3301Project - Human Pose Pixel Art Generation
-Group Project for Tyler Riggs and Aiden Maher
+<h1 align="center">
+   COMP3301 Project - Human Pose Pixel Art Generation
+</h1>
+<h3 align="center">
+  Group Project for Tyler Riggs and Aiden Maher
+</h3>
+<br> 
+<img width="1327" height="802" alt="image" src="https://github.com/user-attachments/assets/6a8a67c3-0526-4131-8948-982f8a70d024" />
+
 
 ## Overview
 This is a browser based app that converts human body landmarks/movements into a real time pixel art character using MediaPipe pose landmarkers and a webcam input.
